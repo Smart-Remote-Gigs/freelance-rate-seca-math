@@ -48,3 +48,19 @@ export function calculateFreelanceRate({
     effectiveTaxRatePct: Number((totalTaxRate * 100).toFixed(2)),
   };
 }
+```
+
+## Example Output (Default Parameters)
+
+* Target Net Income: `$80,000`
+* Overhead + Insurance: `$9,000/yr`
+* Effective Combined Tax Rate: `36.13%` (`22%` income + `14.13%` effective SECA)
+* Total Annual Revenue Needed: **`$134,254`**
+* Real Billable Capacity: `1,440` hours (`48` weeks × `30` billable hrs/week)
+* **Minimum Sustainable Hourly Rate:** **`$93.23/hr`**
+
+---
+
+### Interactive Browser Calculator
+Run your own presets (Solopreneur, US Consultant, Agency Owner, Part-Time) locally in the browser with zero signup:  
+👉 [SRG Freelance Hourly Rate Calculator](https://smartremotegigs.com/tools/freelance-hourly-rate-calculator/)
